@@ -2,10 +2,10 @@
 
 Name: xtl
 Version: 0.7.7
-Release: 1
+Release: 2
 Source0: https://github.com/xtensor-stack/xtl/archive/refs/tags/%{version}.tar.gz
 Summary: Basic tools (containers, algorithms) used by other quantstack packages
-URL: https://github.com/xtl/xtl
+URL: https://github.com/xtensor-stack/xtl
 License: BSD-3-Clause
 Group: System/Libraries
 BuildRequires: cmake
